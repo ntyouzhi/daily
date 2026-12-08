@@ -63,6 +63,11 @@ padding:4px 14px;border-radius:14px;text-decoration:none;transition:.15s}
 .blist a:hover{color:var(--red)}
 .blist .d{color:#9a9184;font-size:11.5px;white-space:nowrap}
 .more{display:inline-block;margin-top:9px;font-size:12.5px;color:var(--navy);text-decoration:none;font-weight:700}
+aside .recent{margin:0;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:14px 16px}
+aside .recent h3{font-family:inherit;font-size:12.5px;color:var(--navy);border-left:none;border-bottom:1px solid var(--line);padding:0 0 7px;margin:0 0 8px;letter-spacing:.5px}
+aside .recent li{font-size:12.5px;padding:6px 0;line-height:1.6}
+aside .recent a{color:var(--ink2)}
+aside .recent a:hover{color:var(--red)}
 .recent{margin:22px 0}
 .recent h3{font-family:SimSun,serif;font-size:17px;margin-bottom:10px;padding-left:10px;border-left:4px solid var(--gold)}
 .recent ul{list-style:none}
