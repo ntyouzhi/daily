@@ -4,7 +4,7 @@
 body{background:var(--paper);color:var(--ink);font-size:15px;line-height:1.75;
 font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--navy)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
 .masthead{border-bottom:3px double var(--ink);padding:22px 0 13px;margin-bottom:0}
 .mast{display:flex;align-items:center;gap:16px}
 .seal{width:54px;height:54px;flex:0 0 54px;background:var(--red);color:#fff;border-radius:4px;
@@ -28,12 +28,16 @@ line-height:1.1;letter-spacing:2px;text-indent:2px;box-shadow:inset 0 0 0 2px rg
 .tab:hover{border-color:var(--navy);color:var(--navy)}
 .tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .toolbar .cnt{margin-left:auto;font-size:11.5px;color:var(--sub)}
-.layout{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:26px}
+.layout{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:26px}
+.layout main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;align-items:start}
+.layout main>.item{margin-bottom:0}
+.layout main>.item.lead{grid-column:1/-1}
+.layout main>.empty{grid-column:1/-1}
 .item{background:#fff;border:1px solid var(--line2);border-radius:6px;padding:15px 18px;margin-bottom:14px}
 .item.lead{padding:19px 22px}
 .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:11.5px;color:var(--sub)}
 .tag{padding:1px 8px;border-radius:2px;color:#fff;font-size:11px;letter-spacing:.5px}
-.tag.nat{background:var(--navy)}.tag.prov{background:var(--green)}.tag.city{background:#8a5a1d}
+.tag.nat{background:var(--navy)}.tag.prov{background:var(--green)}.tag.city{background:#8a5a1d}.tag.outer{background:#4d6485}
 .star{color:var(--red);background:#fdeceb;border:1px solid #f3cfcb;padding:1px 7px;border-radius:2px}
 .meta .when{margin-left:auto}
 .item h2{font-family:SimSun,"Songti SC",serif;font-size:19px;line-height:1.5;margin:9px 0 6px;font-weight:700}
@@ -95,7 +99,12 @@ font-family:inherit;background:#fff;color:var(--ink);margin-bottom:6px;outline:n
 .about p{margin:8px 0;text-align:justify}
 .about li{margin:5px 0 5px 20px}
 .empty{display:none;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:30px;text-align:center;color:var(--sub);font-size:13.5px;margin-bottom:14px}
+@media (max-width:1180px){
+ .layout main{grid-template-columns:1fr}
+}
 @media (max-width:880px){
+ .layout main{grid-template-columns:1fr}
+ .layout main>.item{margin-bottom:14px}
  .layout{grid-template-columns:1fr}
  .brand h1{font-size:25px;letter-spacing:3px}
  .seal{width:44px;height:44px;flex:0 0 44px;font-size:15px}
